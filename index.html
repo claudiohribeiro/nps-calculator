@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de NPS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Calculadora de NPS</h1>
+        <p>Net Promoter Score</p>
+
+        <label for="promotores">Promotores:</label>
+        <input type="number" id="promotores" min="0" value="0">
+
+        <label for="neutros">Neutros:</label>
+        <input type="number" id="neutros" min="0" value="0">
+
+        <label for="detratores">Detratores:</label>
+        <input type="number" id="detratores" min="0" value="0">
+
+        <button onclick="calcularNPS()">Calcular NPS</button>
+
+        <h2 id="resultado">NPS: --</h2>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
