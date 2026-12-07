@@ -6,6 +6,22 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Version](https://img.shields.io/badge/Version-1.0-blue)
 
+
+
+![Status](https://img.shields.io/badge/Status-Homologado-success)
+![Tests](https://img.shields.io/badge/Tests-10%2F10-success)
+
+## Demonstração online
+
+[Acessar a Calculadora de NPS](https://claudiohribeiro.github.io/nps-calculator/)
+
+## Qualidade e homologação
+
+A versão 1.0 foi submetida a 10 testes funcionais
+manuais, obtendo 100% de aprovação.
+
+[Consultar relatório de testes](TESTS.md)
+
 ## Sobre o projeto
 
 A NPS Calculator é uma aplicação web desenvolvida como
